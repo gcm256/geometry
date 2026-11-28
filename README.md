@@ -1,5 +1,5 @@
 # geometry
-Conics, Modern Triangle Geometry[^15], Triangle Centers, Triangle Conics[^16], Circumconics, Inconics, Triangle Cubics[^17].
+Conics, Modern Triangle Geometry[^15], Triangle Centers, Triangle Conics[^16], Circumconics[^18], Inconics[^19], Triangle Cubics[^17].
 
 ## Some Properties of Conics
 
@@ -17,6 +17,8 @@ Conics, Modern Triangle Geometry[^15], Triangle Centers, Triangle Conics[^16], C
 6. For all conics,
     - Tangent intercept between point of contact and directrix, subtends $`90^\circ`$ at the (corresponding) focus.
 
+----
+
 ### Hyperbola
 
 - Angle between asymptotes, $`\theta = 2sec^{-1}(e)`$, where $`e`$ is the eccentricity.
@@ -28,6 +30,8 @@ Conics, Modern Triangle Geometry[^15], Triangle Centers, Triangle Conics[^16], C
 - Normals from a given point: 0, 1, 2, 3, or 4 normals are possible depending on the location of the point.
      - ‼️: TODO: What are these regions that decide the number of normals that can be drawn from a point in the region?
 - Number of tangents or normals from a given point relate to the Theory of Equations. Beacuse, we need to find the number of possible real roots (and their multiplicities), of the equation obtained by passing the general equation of tangent or normal, through the given point.
+
+----
 
 ## Circumconics
 
@@ -43,15 +47,21 @@ Isogonal Conjugate (IC) of a straight line L, is a circumconic (and vice versa).
        - Has its center on the nine-point circle[^7], where the two ($`\perp`$) Simson lines at the ends of the diameter L meet.
          - These two Simson lines are the asymptotes. See [below](#circumhyperbolas).
 
+----
+
 ### Circumcircle
 
 - The two Simson lines at the ends of any diameter to the circumcircle are $`\perp`$ to each other and meet on the nine-point circle.
+
+----
 
 ### Circumhyperbolas
 
 - If the angle between asymptotes of IC(L) is $`\theta`$ and the angle of incidence of L on the circumcircle is $`i`$, then $`\theta + i = 90^\circ`$.[^4]
     - And, we already know that eccentricity $e = \sec \dfrac{\theta}{2}$ (see [above](#hyperbola)). 
 - The asymptotes of Circumhyperbola IC(L) are the two Simson lines at the two points where the straight line L cuts the circumcircle. 
+
+----
 
 ### Using Trilinear
 
@@ -69,6 +79,8 @@ Isogonal Conjugate (IC) of a straight line L, is a circumconic (and vice versa).
      - This means, the center of circumconic $`\dfrac{\tau_1}{x} + \dfrac{\tau_2}{y} + \dfrac{\tau_3}{z} = 0`$ is the perspector of the circumconic centered at $`(\tau_1 : \tau_2 : \tau_3)`$, and vice versa. This is because the Center of the circumconic $`\dfrac{\tau_1(-a\tau_1 + b\tau_2 + c\tau_3)}{x} : \dfrac{do}{y} : \dfrac{do}{z} = 0`$ is simply the point $`(\tau_1 : \tau_2 : \tau_3)`$.
 - Point $`X_n`$, say $`(\tau_1 : \tau_2 : \tau_3)`$, is the crossdifference of every pair of points on line $`\tau_1x + \tau_2y + \tau_3z = 0`$. This line is denoted by $`L_n`$ in ETC. Further, $`X_n`$ is the only point that is the crossdifference of any pair of points on this line.
 
+----
+
 ## Trilinear Polar
 
 Trilinear Polar of:
@@ -78,6 +90,8 @@ Trilinear Polar of:
 - $H$: $x { } \cos A + y { } \cos B + z { } \cos C = 0$ ie $L_3$ (Orthic Axis)
 - $K$: $\dfrac{x}{a} + \dfrac{y}{b} + \dfrac{z}{c} = 0$ ie $L_2$ (Lemoine Axis)
 
+----
+
 ## Nine-Point Circle[^14], Incircle, Excircles
 
 We know that isogonal conjugate points share the same Pedal Circle, with their midpoint as its center. 
@@ -86,6 +100,8 @@ We know that isogonal conjugate points share the same Pedal Circle, with their m
 - **Feuerbach's Theorem:**[^8]
     - The Nine-Point-Circle is tangent, internally, to the Incircle (at ETC[^9] Point $X(11)$ called the Feuerbach Point).
     - The Nine-Point-Circle is also tangent, externally, to the 3 Excircles.
+
+----
 
 ### Incenter-Excenter Lemma[^10]
 
@@ -111,6 +127,8 @@ Also, the centers of an $I-J$ circle and its corresponding $J-J$ circle (of the 
 - When can a circumhyperbola have $e > \sqrt{2}$?
 - What is the locus of a circumconic IC(L)'s center, if its eccentricity is given? eg For $e=\sqrt{2}$ (ie when L cuts circumcircle at $90^\circ$ ie L passes through the circumcenter), the locus of the center of the circumconic (which is rectangular circumhyperbola) is the 9-Point-Circle.
 
+----
+
 ## Geometry Journals
 
 - [International Journal of Geometry](https://ijgeometry.com/volumes/)
@@ -120,8 +138,20 @@ Also, the centers of an $I-J$ circle and its corresponding $J-J$ circle (of the 
 - [KoG - Journal of Croatian Society for Geometry and Graphics](https://hrcak.srce.hr/en/kog)
 - [MDPI Journal of Geometry](https://www.mdpi.com/journal/geometry)
 - [International Journal of Computer Discovered Mathematics (IJCDM)](https://www.journal-1.eu/index.htm)
+- [GLOBAL JOURNAL OF ADVANCED RESEARCH ON CLASSICAL AND MODERN GEOMETRIES” (GJARCMG)](https://geometry-math-journal.ro/)
+
+----
 
 ## References
+
+- https://en.wikipedia.org/wiki/Steiner_inellipse#References
+  - [**A Distorted View of Geometry**](https://www.semanticscholar.org/paper/A-Distorted-View-of-Geometry-Chakerian/f67c9d7f757086e5ccc22f67b24f19423da49aff),
+    G. Chakerian, [_Dolciani Mathematical Expositions_](https://pubs.ams.org/ebooks/dol/004/), Mathematical Plums (1979), Edited by Ross Honsberger.
+  - [**Triangles, Ellipses, and Cubic Polynomials**](https://www.tandfonline.com/doi/abs/10.1080/00029890.2008.11920581),
+    D. Minda, S. Phelps, [_The American Mathematical Monthly_](https://www.tandfonline.com/toc/uamm20/115/8), Volume 115, Issue 8 (2008).
+
+----
+
 [^3]: Ross Honsberger, ***Episodes in Nineteenth and Twentieth Century Euclidean Geometry***, Mathematical Assoc. of Amer., Chapter 5, pp. 47-48, 1995.
 [^4]: [John Casey, ***A Treatise on the Analytical Geometry of the Point, Line, Circle, and Conic Sections, Containing an Account of Its Most Recent Extensions, with Numerous Examples., 2nd rev. enl. ed.*** Dublin: Hodges, Figgis, & Co., Article 342, p. 428, 1893.](https://archive.org/details/treatiseonanalyt00caseuoft/treatiseonanalyt00caseuoft/page/n465/mode/2up)
 [^5]: Steiner's Theorem. [John Wellesley Russell, ***An Elementary Treatise on Pure Geometry with Numerous Examples***, p. 161, 1893](https://archive.org/details/cu31924059551501/page/n184/mode/1up)
@@ -139,3 +169,11 @@ Also, the centers of an $I-J$ circle and its corresponding $J-J$ circle (of the 
 [^15]: https://mathworld.wolfram.com/topics/TriangleProperties.html
 [^16]: https://mathworld.wolfram.com/topics/TriangleConics.html , https://mathworld.wolfram.com/topics/TriangleCircles.html , https://mathworld.wolfram.com/CentralCircle.html
 [^17]: https://mathworld.wolfram.com/topics/TriangleCubics.html
+[^18]: https://mathworld.wolfram.com/Circumconic.html \
+https://mathworld.wolfram.com/Circumhyperbola.html \
+https://mathworld.wolfram.com/Circumellipse.html \
+https://mathworld.wolfram.com/SteinerCircumellipse.html
+[^19]: https://mathworld.wolfram.com/Inconic.html \
+https://mathworld.wolfram.com/Inellipse.html \
+https://mathworld.wolfram.com/SteinerInellipse.html
+
