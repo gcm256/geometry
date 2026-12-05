@@ -204,6 +204,7 @@ A group can have an entire "family" of representations across many different dim
 ## Appendix and References
 
 - https://en.wikipedia.org/wiki/Template:Number_systems
+- https://en.wikipedia.org/wiki/Template:Number_theory
 - https://en.wikipedia.org/wiki/Clifford_algebra aka https://en.wikipedia.org/wiki/Geometric_algebra
 - https://en.wikipedia.org/wiki/Geometric_analysis
 - https://en.wikipedia.org/wiki/Geometric_calculus#Relation_to_differential_geometry
@@ -219,6 +220,11 @@ A group can have an entire "family" of representations across many different dim
 - https://en.wikipedia.org/wiki/Template:Dimension_topics
 - https://en.wikipedia.org/wiki/Template:Tensors
 - https://en.wikipedia.org/wiki/Template:Riemannian_geometry
+- https://en.wikipedia.org/wiki/Template:Manifolds
+- https://en.wikipedia.org/wiki/Symmetric_space
+- https://en.wikipedia.org/wiki/Riemannian_manifold
+- https://en.wikipedia.org/wiki/Riemann_surface
+- https://en.wikipedia.org/wiki/Pseudo-Riemannian_manifold
 - https://en.wikipedia.org/wiki/Template:Curvature
 - https://en.wikipedia.org/wiki/Spinor_group
 - https://en.wikipedia.org/wiki/Quaternionic_representation
