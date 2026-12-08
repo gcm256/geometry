@@ -39,6 +39,33 @@ See:
 - **OKLCH** → How modern software wants humans to edit color
 
 ----
+
+## [Lunar Standstill](https://en.wikipedia.org/wiki/Lunar_standstill)
+
+The Period of the Resulting Latitude Band is 18.6 years, which is the Moon's Nodal Precession Cycle (The Standstill Cycle).
+
+| Phase of Cycle	     | Maximum Tilt Calculation | Resulting Latitude Band |
+|----                    |----                      |----                     |
+| Major Lunar Standstill | 23.5° + 5.1°             | 28.6° N to 28.6° S      |
+| Minor Lunar Standstill | 23.5° + 5.1°	            | 18.4° N to 18.4° S      |
+
+https://eclipsewise.com/help/moonorbit.html
+
+Types of Lunar months:
+1. Synodic month: The phase cycle (New Moon to New Moon).
+2. Draconic month: The node-crossing cycle (Node back to same Node).
+3. Anomalistic month: The distance cycle (Perigee to Perigee).
+
+----
+
+## [Waves](https://en.wikipedia.org/wiki/Template:Velocities_of_Waves): [Phase Velocity](https://en.wikipedia.org/wiki/Phase_velocity) vs [Group Velocity](https://en.wikipedia.org/wiki/Group_velocity) vs [Signal velocity](https://en.wikipedia.org/wiki/Signal_velocity)
+
+Apart from laser dot movements on Moon, shadow movements, phase velocity etc, another [superluminal](https://en.wikipedia.org/wiki/Superluminal) occurrence is 
+the expansion of space itself (expanding universe). Objects may appear to move away from each other (due to space expanding) at superluminal speeds.
+
+But in every case, none of them are (or have) signal speeds greater than `c`.
+
+----
 ----
 
 ## Are We Living In A Simulation? Yes, Most Likely.[^4]
