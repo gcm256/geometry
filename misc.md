@@ -56,6 +56,19 @@ Types of Lunar months:
 2. Draconic month: The node-crossing cycle (Node back to same Node).
 3. Anomalistic month: The distance cycle (Perigee to Perigee).
 
+### Refs:
+
+- [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://youtu.be/HhytgdlTz5Q)
+  [Lunar Standstill Orbital Precession](https://youtu.be/HhytgdlTz5Q)
+- [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://youtu.be/LQPwVRlIVWo?t=420)
+  [WHAT IS THE MAJOR LUNAR STANDSTILL?](https://youtu.be/LQPwVRlIVWo?t=420)
+- [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://youtu.be/RV3p-Hg6a54?t=490)
+  [Patterns of the Moon - Orbital Mechanics & Standstills](https://youtu.be/RV3p-Hg6a54?t=490)
+- [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://youtu.be/RBM7uJXHXRg?list=PLwRLDMx76JScpdcjJOIvIdSYni0bImyJp&t=485)
+  [Lunar Standstill](https://youtu.be/RBM7uJXHXRg?list=PLwRLDMx76JScpdcjJOIvIdSYni0bImyJp&t=485)
+- [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://youtu.be/uNQewqqghWs?t=1465)
+  [The Rest Is Science - Earth’s Tilt Makes Time Slippery - Combined Effect of Earth's Eccentric Orbit & Its Axial Tilt On Solar Day Length](https://youtu.be/uNQewqqghWs?t=1465)
+
 ----
 
 ## [Waves](https://en.wikipedia.org/wiki/Template:Velocities_of_Waves): [Phase Velocity](https://en.wikipedia.org/wiki/Phase_velocity) vs [Group Velocity](https://en.wikipedia.org/wiki/Group_velocity) vs [Signal velocity](https://en.wikipedia.org/wiki/Signal_velocity)
