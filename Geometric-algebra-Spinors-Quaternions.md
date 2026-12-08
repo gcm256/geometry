@@ -10,31 +10,35 @@ In advanced mathematics, quantum geometry and modern physics, however, the point
 
 Algebraically, points are composite structures built from quadratic combinations of spinors.
 
-Cosmologically, generic spacetime points are viewed as emergent, derived phenomena. 
-They require an interacting web or superposition of multiple fundamental spinorial degrees of freedom to exist.
-Therefore smooth space and time are also macro-phenomena built out of foundational spinorial elements.
+Cosmologically, in emergent spacetime models (such as Roger Penrose’s twistor theory), generic spacetime points are viewed as derived phenomena. 
+They arise from an interacting web or superposition of fundamental spinorial degrees of freedom, making smooth spacetime an emergent, macroscopic structure.
 
 ### Example
 
-In the simplest case of non-relativistic Euclidean space with Cartesian co-ordinates, a point ($x, y, z$) in 3D space (or a point ($x_1, x_2, \cdots , x_n$) in $n$-dimensional space)
+In the simplest case of non-relativistic Euclidean space with Cartesian coordinates, a point ($x, y, z$) in 3D space (or a point ($x_1, x_2, \cdots , x_n$) in $n$-dimensional space)
 is represented by its **position-vector** and any vector can be constructed with spinors.
 
-For relativistic non-Euclidean space, To represent a specific point (let's say a point in 4D spacetime with coordinates $x^{\mu} = (t, x, y, z)$ ) using spinors, 
-we translate the point's coordinates into the following Hermitian matrix with the [spacetime interval](https://en.wikipedia.org/wiki/Spacetime#Spacetime_interval) 
-$t^2 - x^2 - y^2 - z^2$ as its determinant, and then build that matrix out of pairs of Weyl spinors. Note that we're using 
-[geometrized natural units](https://en.wikipedia.org/wiki/Geometrized_unit_system), eg Plank units, where $c=1$.
+Now consider **4D complexified Minkowski (ie flat) spacetime (ℂ𝕄)**. It completely contains **standard 4D special relativity** as a **_real_ slice**. 
+We represent a specific point/event with **complex** coordinates $x^{\mu} = (t, x, y, z) \in ℂ^4$ by mapping it to a **general
+$2 \times 2$ complex matrix $X$** whose determinant equals the [spacetime interval](https://en.wikipedia.org/wiki/Spacetime#Spacetime_interval) $t^2 - x^2 - y^2 - z^2$. 
+We then decompose that matrix into outer products of 2-component Weyl spinors. Using [geometrized natural units](https://en.wikipedia.org/wiki/Geometrized_unit_system) (eg Planck units,
+where $c=1$) and the Pauli four-vector $`\sigma_\mu = (I, \sigma_x, \sigma_y, \sigma_z)`$:
 
-$$ X = x^\mu(\sigma_\mu) = 
+$$ X = x^\mu\sigma_\mu = 
 \begin{pmatrix} 
 t + z & x - iy \\ 
 x + iy & t - z
 \end{pmatrix} $$
 
-Then we can use Linear Algebra ([SVD](https://en.wikipedia.org/wiki/Singular_value_decomposition#Example) or [EVD](https://en.wikipedia.org/wiki/Eigendecomposition_of_a_matrix) 
-[Matrix decomposition](https://en.wikipedia.org/wiki/Matrix_decomposition)) to write the point matrix $X$ as a sum of spinor-pair-products.
+Using Linear Algebra ([SVD](https://en.wikipedia.org/wiki/Singular_value_decomposition#Example) or [EVD](https://en.wikipedia.org/wiki/Eigendecomposition_of_a_matrix) 
+[Matrix decomposition](https://en.wikipedia.org/wiki/Matrix_decomposition)) we can write the point matrix $X$ as a sum of spinor outer products:
 
-- **When the determinant $t^2 - x^2 - y^2 - z^2 = 0$**: The point lies on the light-cone. Matrix $X$ is rank-1, so can be written as a
-  single spinor-pair outer product $X = \phi\psi^T$, where each Spinor is of the form
+- **When  $det(X) = t^2 - x^2 - y^2 - z^2 = 0$**: The point lies on the complex null cone (a null vector). (For real $t,x,y,z$, the point lies on the light-cone).
+  Matrix $X$ is rank-1, so can be written as a single spinor-pair outer product:
+```math
+  X = \phi\psi^T
+```
+  where each spinor is a 2-component Weyl spinor of the form:
 
 $$
     \begin{pmatrix}
@@ -43,15 +47,56 @@ $$
     \end{pmatrix}
 $$
   
-- **When the determinant $t^2 - x^2 - y^2 - z^2 ≠ 0$**: The point lies off the light-cone. Matrix $X$ is full rank-2, requiring exactly two independent spinor pairs added together
-  eg $X = \phi_1{\psi_1}^T +  \phi_2{\psi_2}^T$
+- **When $det(X) = t^2 - x^2 - y^2 - z^2 ≠ 0$**: The point lies off the null cone. (For real $t,x,y,z$, the point lies off the light-cone).
+  Matrix $X$ is full rank-2, requiring a sum of exactly two independent spinor-pair outer products:
+```math
+  X = \phi_1{\psi_1}^T +  \phi_2{\psi_2}^T
+```
 
 > [!IMPORTANT]
-> - For $d$-dimensions, using chiral splitting (Weyl spinors) in even dimensions, the point matrix $X$ will be $N \times N$ where $N = 2^{\lfloor d/2 \rfloor - 1}$.
->   The number of Spinor pairs will be rank($X$) and \
->   $X = \displaystyle\sum_{i=1}^{\text{ rank }(X)} \phi_i{\psi_i}^T$
-> - When the point eg $(t, x, y, z)$ is such that the point matrix $X$ is symmetric, each spinor pair will be conjugates: $\psi_i = \overline{\phi_i}$
-> 
+> - **Rank Decomposition**: Because $X$⁠ is a $2 \times 2$ complex matrix, any point in ℂ𝕄⁠ decomposes into at most $\text{rank}(X) \leq 2$ spinor outer products:
+> ```math
+>   X=\sum _{i=1}^{\text{rank}(X)}\phi _{i}\psi _{i}^{T}
+> ```
+> - **The Reality Condition (Real Spacetime 𝕄)**: Real physical Minkowski space ($`(t,x,y,z) \in ℝ^4`$) is recovered by imposing the Hermitian reality condition $X = X^\dagger$.
+>   When $X$ is Hermitian, each spinor pair is forced to be complex conjugates up to a sign ($`\psi_i = \pm\bar{\phi}_i`$), reducing the outer product to
+>   $`X = \sum \pm \phi_i \phi_i^\dagger`$. (In the special real slice where $y = 0$, $X$⁠ becomes real and symmetric, allowing $\psi_i = \pm\phi_i$ with real components). 
+> - **For $d$-dimensions**: Using chiral splitting (Weyl spinors) in even dimensions, the point matrix $X$ will be $N \times N$ where $N = 2^{\lfloor d/2 \rfloor - 1}$.
+>   The number of Spinor pairs will be rank($X$) and
+> ```math
+>   X = \displaystyle\sum_{i=1}^{\text{ rank }(X)} \phi_i{\psi_i}^T
+> ```
+>   While vectors in $d=4$ map to $2 \times 2$ matrices, vectors in higher dimensions map to different bilinear spinor representations
+>   (for example, **_antisymmetric_** $4 \times 4$ matrices in $`d=6`$). 
+>
+
+> [!NOTE]
+> ℂ𝕄 is a **flat complex manifold**. It describes Flat Twistors & **complexified Special Relativity**, not General Relativity.
+> To include gravity and curved spacetime, we have to move from global point matrices to local tangent spaces, or deform twistor space itself.
+> Physicists do this in three main ways:
+> - **Local Spinor Formalism (Curved Spacetime)**: \
+>   In General Relativity, spacetime is only flat _locally_ (at an infinitesimal scale around any single point).
+>   Instead of mapping a global spacetime point $(t,x,y,z)$ to a matrix $X$, we map **infinitesimal displacement vectors** ($`dx^{\mu }`$⁠) or **tangent vectors** ($`v^{\mu }`$⁠)
+>   at each point to a $2 \times 2$ matrix using local Pauli matrices (called **Infeld–van der Waerden symbols**, $`\sigma_\mu^{A\dot{A}}(x)`$)
+>   that now vary from point to point.
+>   
+> - **Penrose's Non-Linear Graviton (Self-Dual GR)**: \
+>   In Twistor Theory, Roger Penrose showed that you can curve complexified spacetime by **deforming the complex structure of twistor space** itself (gluing patches of
+>   twistor space together non-linearly). This produces curved complex spacetimes that solve Einstein's vacuum equations—specifically **self-dual** (or **anti-self-dual) spacetimes**,
+>   which describe gravitons of a single helicity.
+>   
+> - **The "Googly" Problem (Full General Relativity)**: \
+>   Capturing _full_ non-linear General Relativity (containing both left- and right-handed gravitons simultaneously) in pure twistor/spinor terms is notoriously difficult and
+>   remains an open frontier in mathematical physics (known as the **Googly problem**). Approaches like **ambitwistor strings**, **Ashtekar variables** (used in Loop Quantum Gravity), and
+>   **celestial holography** successfully use spinor variables to describe full General Relativity, though the simple $X = \phi\psi^T$ point-construction no longer holds globally.
+>
+> | Mathematical Framework         | Curvature | Physics Covered                   | Spinor Role |
+> |----                            |----       |----                               |----         |
+> | **Real Minkowski (𝕄)**         | Flat      | Special Relativity                | Global points built from $`\pm\phi\phi^\dagger`$ |
+> | **Complex Minkowski (ℂ𝕄⁠)**     | Flat      | Complexified SR / Flat Twistors   | Global points built from $`\phi\psi^T`$ |
+> | **Curved Lorentzian Manifold** | Curved    | General Relativity                 | Local tangent vectors built from $`\sigma_\mu(x)`$ |
+> | **Deformed Twistor Space**     | Curved    | Self-Dual GR (Non-linear Graviton) | Points emerge as holomorphic curves in twistor space |
+
 
 ## A Tensor is a Product of 2 Spinors
 
