@@ -47,7 +47,7 @@ The Period of the Resulting Latitude Band is 18.6 years, which is the Moon's Nod
 | Phase of Cycle	     | Maximum Tilt Calculation | Resulting Latitude Band |
 |----                    |----                      |----                     |
 | Major Lunar Standstill | 23.5° + 5.1°             | 28.6° N to 28.6° S      |
-| Minor Lunar Standstill | 23.5° + 5.1°	            | 18.4° N to 18.4° S      |
+| Minor Lunar Standstill | 23.5° - 5.1°	            | 18.4° N to 18.4° S      |
 
 https://eclipsewise.com/help/moonorbit.html
 
