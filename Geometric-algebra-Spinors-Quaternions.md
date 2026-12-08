@@ -82,6 +82,8 @@ $$
 > 
 > In **Special Relativity** (flat), $X = \sum \phi_i \psi_i^T$ builds spacetime points directly since both _points_ and _vectors_ share the same algebra.
 >
+> ----
+> 
 > But in curved manifolds, adding two points or multiplying coordinates $x^\mu$ by constant Pauli matrices $\sigma_\mu$ has no geometric meaning because
 > **curved manifolds are not vector spaces**. So global point matrix $X$ and
 > its spectral/rank decomposition will no longer work for global points in General Relativity ie when gravity (curvature) is turned on.
@@ -97,9 +99,20 @@ $$
 >
 > - **Exact Same Spinor Decomposition**: Because $V$⁠ is still a $2 \times 2$ matrix at each point, exact same matrix decomposition still applies to **vectors** in General Relativity:
 >   - **Null vectors (light rays)**: $\det(V) = 0 \implies V = \pm \phi\bar{\phi}^T$ (rank-1).
->   - **Timelike/spacelike vectors (massive particles)**: $\det(V) \neq 0 \implies V = \lambda_1\phi_1\bar{\phi_1}^T + \lambda_2\phi_2\bar{\phi_2}^T$ (rank-2). 
+>   - **Timelike vectors (massive particles) & spacelike vectors**: $\det(V) \neq 0 \implies V = \lambda_1\phi_1\bar{\phi_1}^T + \lambda_2\phi_2\bar{\phi_2}^T$ (rank-2). 
 > 
-> In **General Relativity** (curved), points become **_topological events on a curved manifold_**, while spinor outer-product decomposition shifts from building points
+> In **General Relativity** (curved), the full Riemann curvature tensor ($`R_{\mu \nu \rho \sigma }`$) splits into two parts:
+> - **Ricci curvature ($`R_{\mu \nu }`$⁠)**: Determined locally by matter and energy ($`T_{\mu \nu }`$⁠).
+> - **Weyl curvature ($`C_{\mu \nu \rho \sigma }`$)**: Describes curvature of empty space.
+>   Even without matter, spacetime can be curved by tidal stretching, gravitational waves, black holes (singularities/topology), free gravitational fields that propagate through
+>   empty space, or the intrinsic energy of the vacuum itself ($`\Lambda`$). 
+> 
+> In a vacuum ($`R_{\mu\nu} = 0`$), the Ricci part vanishes completely, so the full spacetime curvature tensor reduces directly to the Weyl tensor:
+> ```math
+> R_{\mu \nu \rho \sigma }=C_{\mu \nu \rho \sigma }
+> ```
+>
+> In GR, points become **_topological events on a curved manifold_**, while spinor outer-product decomposition shifts from building points
 > to building _local tangent vectors and light rays_ at each point.
 >
 > To include gravity and curved spacetime therefore, we have to move from global point matrices to local tangent spaces, or deform twistor space itself.
@@ -112,25 +125,29 @@ $$
 >   
 > - **Penrose's Non-Linear Graviton (Self-Dual GR)**: \
 >   In Twistor Theory, Roger Penrose showed that you can curve complexified spacetime by **deforming the complex structure of twistor space** itself (gluing patches of
->   twistor space together non-linearly). This produces 4-complex-dimensional curved spacetimes (8 real dimensions) that solve Einstein's vacuum equations
->   for only _one_ chirality (self-dual gravity)—specifically **self-dual** (or **anti-self-dual) spacetimes**, which describe gravitons of a single helicity
+>   twistor space together non-linearly). This produces 4-complex-dimensional curved spacetimes (8 real dimensions) that solve Einstein's vacuum equations (ie in empty space without
+>   any matter fields) for only _one_ chirality (self-dual gravity)—specifically **self-dual** (or **anti-self-dual) spacetimes**, which describe gravitons of a single helicity
 >   (Note: **_helicity_** & **_chirality_** are identical for massless particles).
 >   Because real Lorentzian spacetime forces both chiralities to exist equally, non-trivial solutions here _must_ live in complexified GR. Complexifying the _spacetime_
 >   simply **decouples** the two chiralities so they are no longer chained together by complex conjugation—it doesn't automatically turn both of them on. So each solution in this
->   approach represents a pure right-handed gravitational field. Note: The 2-component Weyl spinors and the chiral components of the curvature tensor (or chiral curvature spinors) are
->   inherently complex numbers. Gravity _is_ the spacetime curvature and the spacetime curvature tensor ($`C_{\mu\nu\rho\sigma}`$) is the sum of its two chiral components.
->   So _real_ (non-complexified) spacetime constrains/couples its two chiral components to being conjugates (for the sum to be real). Complexified spacetime removes this
->   constraint/coupling, so the chiral components can be independent/decoupled.
+>   approach represents a pure right-handed (or pure left-handed) gravitational field.
+>   Note: The 2-component Weyl spinors and the chiral components of the curvature tensor (or chiral curvature spinors) are
+>   inherently complex numbers. Gravity _is_ the spacetime curvature and the spacetime curvature tensor in vacuum (Weyl curvature $`C_{\mu\nu\rho\sigma}`$)
+>   is the sum of its two chiral components.
+>   So _real_ (non-complexified) spacetime constrains/couples its two chiral components to being conjugates (for the sum to be real).
+>   Complexified spacetime removes this constraint/coupling, so the chiral components can be independent/decoupled.
 >   
 > - **The "Googly" Problem (Full General Relativity)**: \
 >   Capturing _full_ non-linear General Relativity (containing both left- and right-handed gravitons simultaneously) in pure twistor/spinor terms is notoriously difficult and
 >   remains an open frontier in mathematical physics (known as the **Googly problem**). Approaches like **ambitwistor strings**, **Ashtekar variables** (used in Loop Quantum Gravity), and
 >   **celestial holography** successfully use spinor variables to describe full General Relativity, though the simple $X = \phi\psi^T$ point-construction no longer holds globally.
 >
+> ----
+> 
 > | Mathematical Framework         | Curvature | Physics Covered                   | Spinor Role |
 > |----                            |----       |----                               |----         |
-> | **Real Minkowski (𝕄)**         | Flat & Real     | Special Relativity (SR)           | Global points built from $`\pm\phi\bar{\phi}^T`$ |
-> | **Complex Minkowski (ℂ𝕄⁠)**     | Flat & Complex  | Complexified SR / Flat Twistors   | Global points built from $`\phi\psi^T`$ |
+> | **Real Minkowski (𝕄)**         | Flat & Real     | Special Relativity (SR)           | Global points built from $`\sum \pm\phi\bar{\phi}^T`$ |
+> | **Complex Minkowski (ℂ𝕄⁠)**     | Flat & Complex  | Complexified SR / Flat Twistors   | Global points built from $`\sum \phi\psi^T`$ |
 > | **Local Spinor Formalism** _(Curved Lorentzian Manifold)_    | Curved & Real   | General Relativity (GR)                | Local tangent vectors built from $`\sigma_\mu(x)`$ |
 > | **Penrose's Non-Linear Graviton** _(Deformed Twistor Space)_ | Curved & Complex   | Self-Dual GR (Non-linear Graviton) | Points emerge as holomorphic curves in twistor space |
 > | **The "Googly" Problem** _(Full GR in Twistor Space)_ | Curved & Complex | The Bridge (Complex $\rightarrow$ Real GR) | Unsolved challenge of encoding _both_ chiralities at once in twistor space so that we can impose a reality condition and recover **real, physical 4D General Relativity** (not just the chiral complexified version).
