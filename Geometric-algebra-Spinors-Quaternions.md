@@ -209,8 +209,8 @@ The rule of dropping by 2 ranks is a universal rule of the **mathematical act of
 - **For Spin-Tensors**: Because a spin-tensor is a hybrid object carrying _two completely different types of indices_, it requires two different "rulers" to contract them:
   - **For the Spacetime/Vector Indices**: Use the **spacetime metric** ($g_{\mu\nu}$) to contract spacetime indices (dropping the tensor rank by 2).
   - **For the Spinor Indices**: Contraction pairs spinor indices which also requires consuming a pair of indices at a time, similarly reducing the index count by 2.
-    Use the **spinor metric / charge-conjugation matrix ($C$)** or the **antisymmetric metric** (eg **epsilon symbol** $\epsilon^{\alpha\beta}$) to
-    contract the spinor indices (dropping the spinor rank by 2).
+    Use the antisymmetric spinor metric (epsilon symbol $`\epsilon^{\alpha\beta }`$⁠ for 2-component Weyl spinors; charge-conjugation matrix $C$⁠ for 4-component Dirac/Majorana spinors)
+    to contract the spinor indices (dropping the spinor rank by 2).
   
 ### The "Even vs. Odd" Rule of Spinor Products
 
