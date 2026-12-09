@@ -422,4 +422,5 @@ A group can have an entire "family" of representations across many different dim
 - https://en.wikipedia.org/wiki/Spinors_in_three_dimensions
 - https://en.wikipedia.org/wiki/Quaternions_and_spatial_rotation
 - https://en.wikipedia.org/wiki/Template:Linear_algebra
+- https://en.wikipedia.org/wiki/Template:Matrix_classes
 - https://en.wikipedia.org/wiki/Template:Spectral_theory
