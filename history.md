@@ -322,6 +322,11 @@ block
 - Kurds
 - Yazidis
 
+## Mesopotamia, Assyria, Babylonia, Akkad, Sumer, Chaldea
+
+
+![Mesopotamia rectangular set diagram](./assets/Mesopotamia-Set-Diagram--gemini-svg.svg)
+
 ## See also [^3][^4][^5][^6]
 
 > [!NOTE]
